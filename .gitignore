@@ -1,0 +1,45 @@
+# Database + backups — never push real data
+data/
+*.db
+*.db.bak*
+*.sqlite
+
+# Real association source files (customer names, payments)
+excel_source/
+*.xls
+*.xlsx
+*.docx
+
+# Generated/test outputs and session files
+logs/
+ship_bill.pdf
+ship_cookies.txt
+*cookies*.txt
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+.env
+venv/
+.venv/
+
+# Node
+node_modules/
+*.local
+
+# OS / editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Temp migration artifacts
+*.xlsx~
+*.xls~
