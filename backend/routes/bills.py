@@ -532,7 +532,7 @@ def _draw_avis_slip(pdf, bill, sx, sy, SW, SH, *,
     if receipt:
         left = max(0.0, round(bill['amount_due'] - bill['amount_paid'], 2))
         stxt = ('ÉTAT : PAYÉ  /  الحالة : مدفوع' if st == 'paid'
-                else f'RESTE DÛ / الباقي : {left:.2f} DH')
+                else f'RESTE DÛ : {left:.2f} DH  /  الباقي')
         pdf.set_xy(L, scy + 1.2); pdf.cell(W / 2, 4.5, stxt, align='L')
         pdf.set_font('F', '', 7.5)
         pdf.set_xy(L + W / 2, scy + 1.2)
